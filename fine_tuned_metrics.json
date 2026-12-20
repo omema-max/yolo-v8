@@ -1,0 +1,15 @@
+{
+  "Precision": 0.6162855549358617,
+  "Recall": 0.2596944770857814,
+  "mAP@0.5": 0.19375829197079394,
+  "mAP@0.5:0.95": 0.10700674487715957,
+  "Inference time (ms)": 7.533244474996081,
+  "FPS": 132.7449286053497,
+  "AP-small": 0.03655294102025734,
+  "True positives": 2210,
+  "False positives": 1376,
+  "False negatives": 6300,
+  "Crowded recall": 0.19536423841059603,
+  "Crowded images": 50,
+  "Crowded threshold": 48.5
+}
