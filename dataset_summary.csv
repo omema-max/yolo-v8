@@ -1,0 +1,4 @@
+,images,pedestrian,people,bicycle,car,van,truck,tricycle,awning-tricycle,bus,motor
+train,1000,11920,4287,1749,23316,3822,2079,786,481,761,4850
+val,200,3533,1889,479,5122,733,251,356,175,106,1803
+test,200,2635,836,182,3481,677,329,71,69,324,723

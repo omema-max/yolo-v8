@@ -1,0 +1,15 @@
+path: /content/visdrone_assignment/dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+- pedestrian
+- people
+- bicycle
+- car
+- van
+- truck
+- tricycle
+- awning-tricycle
+- bus
+- motor
